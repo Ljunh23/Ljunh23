@@ -5,7 +5,19 @@
 - 📫 연락: 
 
 ### 🛠 기술 스택
-Python · C · Embedded Linux · Git
+
+### Language
+- Python · C 
+### Software
+-  Linux · Git
+### Hardware
+- stm32 · jetson orin nano · Raspberry Pi4
+### AI·VISION
+- OpenCV · YOLO · PyTorch · TensorRT · ONNX
+
+### FPGA
+
+
 
 ### 🧠 프로젝트
 | 프로젝트 | 내용 |
@@ -14,6 +26,4 @@ Python · C · Embedded Linux · Git
 | (생성형 AI 프로젝트) | 진행 중, 완료 후 공개 |
 
 ### 📚 실습 기록
-- 
-- 
-- 
+- [Practice-Firmware](https://github.com/Ljunh23/Practice-Firmware.git) — Cortex-M 펌웨어
