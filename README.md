@@ -1,16 +1,19 @@
-## Hi there 👋
+## 👋 안녕하세요, 온디바이스 AI·임베디드 SW 개발자를 준비하는 이준혁입니다
 
-<!--
-**Ljunh23/Ljunh23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 KDT AI캠퍼스 온디바이스AI SW개발 1기 (2026.07 ~ 2027.02)
+- 🔧 관심 분야: 임베디드 리눅스, 펌웨어, BSP
+- 📫 연락: 
 
-Here are some ideas to get you started:
+### 🛠 기술 스택
+Python · C · Embedded Linux · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 프로젝트
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+
+| (생성형 AI 프로젝트) | 진행 중, 완료 후 공개 | |
+
+### 📚 실습 기록
+- 
+- 
+- 
