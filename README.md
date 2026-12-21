@@ -22,8 +22,8 @@
 ## 🧠 프로젝트
 | 프로젝트 | 내용 |
 |---|---|
-| [Project-Smarthome](https://github.com/Ljunh23/Project-Smarthome.git) | stm32에서 센서데이터 기반 에츄에이터 제어 (팀, 센서 입출력 제어 담당) |
-| [Project-Athena](https://github.com/Ljunh23/Project-Athena.git) | 진행 중, 완료 후 공개 |
+| [Project-Smarthome](https://github.com/Ljunh23/Project-Smarthome.git) | stm32에서 센서데이터 기반 액추에이터 제어 (팀, 센서 입출력 제어 담당) |
+| [Project-Athena](https://github.com/Ljunh23/Project-Athena.git) | AI-G, D3-G보드를 활용한 객체인식 및 통합관제 |
 
 ## 📚 실습 기록
 - [Practice-Firmware](https://github.com/Ljunh23/Practice-Firmware.git) — Cortex-M 펌웨어
