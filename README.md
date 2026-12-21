@@ -23,7 +23,7 @@
 | 프로젝트 | 내용 |
 |---|---|
 | [Project-Smarthome](https://github.com/Ljunh23/Project-Smarthome.git) | stm32에서 센서데이터 기반 에츄에이터 제어 (팀, 센서 입출력 제어 담당) |
-| (생성형 AI 프로젝트) | 진행 중, 완료 후 공개 |
+| [Project-Athena](https://github.com/Ljunh23/Project-Athena.git) | 진행 중, 완료 후 공개 |
 
 ## 📚 실습 기록
 - [Practice-Firmware](https://github.com/Ljunh23/Practice-Firmware.git) — Cortex-M 펌웨어
